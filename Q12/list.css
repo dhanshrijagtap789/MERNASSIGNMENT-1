@@ -1,0 +1,30 @@
+/* Soft colorful background */
+body{
+  background: linear-gradient(to right, #a1c4fd, #c2e9fb);
+  font-family: Arial;
+  text-align: center;
+}
+
+/* Main box */
+.box{
+  background: white;
+  width: 300px;
+  margin: 100px auto;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+/* Task input */
+input{
+  padding: 8px;
+  width: 90%;
+}
+
+/* Task item */
+li{
+  margin: 10px;
+  list-style: none;
+  background: #fbc2eb;
+  padding: 5px;
+  border-radius: 5px;
+}

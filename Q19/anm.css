@@ -1,0 +1,14 @@
+body {
+  background-color: pink;
+  text-align: center;
+  font-family: Arial;
+  padding-top: 120px;
+}
+
+h2 {
+  color: purple;
+  font-size: 30px;
+  border-bottom: 2px solid purple;
+  display: inline-block;
+  padding-bottom: 5px;
+}

@@ -1,0 +1,44 @@
+/* Soft gradient background */
+body{
+  background: linear-gradient(45deg,#f6d365,#fda085);
+  text-align: center;
+  font-family: Arial;
+}
+
+/* Calculator box */
+.box{
+  background: white;
+  padding: 100px;
+  margin: 100px auto;
+  width: 220px;
+  border-radius: 15px;
+}
+
+/* Input display */
+input{
+  width: 90%;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+/* Buttons */
+button{
+  padding: 10px;
+  margin: 3px;
+  border: none;
+  border-radius: 8px;
+  background: #ff6f61;
+  color: white;
+}
+
+div{
+    color:black;
+    font-size: 30px;
+    text-align: left;
+    padding: 60px;
+    text-align: left;   /* left side */
+  font-weight: bold;
+  margin-bottom: 10px;
+
+
+}

@@ -1,0 +1,11 @@
+.button {
+    background: rgb(160, 160, 201);
+    color: white;
+    padding: 15px 20px;
+    transition: 0.3s;     /* smooth change */
+}
+
+.button:hover {
+    background: rgb(111, 0, 255);      /* color change */
+    transform: scale(1.1); /* thoda bada ho jaye */
+}

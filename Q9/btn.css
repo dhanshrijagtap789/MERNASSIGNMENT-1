@@ -1,0 +1,25 @@
+
+button{
+    color: rgb(9, 10, 10);
+    background-color: aquamarine;
+  padding:12px 25px;   /* button bada hoga */
+  font-size:18px;      /* text bada */
+  cursor:pointer;
+}
+
+#pop{
+  display:none;        /* hidden by default */
+  position:fixed;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.4);
+  top:0;
+  left:0;
+}
+
+.inner{
+  background:rgb(183, 128, 128);
+  width:200px;
+  margin:100px auto;
+  padding:15px;
+}

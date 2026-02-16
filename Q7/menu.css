@@ -1,0 +1,7 @@
+#box{
+  display:none;   /* by default hidden */
+  background:rgb(53, 175, 51);
+  padding:30px;
+  margin-top:40px;
+  width:300px;
+}

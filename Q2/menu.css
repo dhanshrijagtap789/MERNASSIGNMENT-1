@@ -1,0 +1,11 @@
+.menu {
+    display: flex;          /* sab link line me aa jayenge */
+    background: rgb(225, 133, 133);
+    padding: 20px;
+}
+
+.menu a {
+    color: rgb(18, 14, 14);
+    margin-right: 60px;     /* link ke beech gap */
+    text-decoration: none;  /* underline hatane ke liye */
+}

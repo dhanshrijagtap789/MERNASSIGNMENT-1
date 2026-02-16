@@ -1,0 +1,36 @@
+body {
+  background-color: #f2f2ff;
+  text-align: center;
+  font-family: Arial;
+  padding-top: 80px;
+}
+
+h2 {
+  color: #090916;
+}
+
+form {
+  background-color: white;
+  display: inline-block;
+  padding: 20px;
+  border: 2px solid #3333cc;
+  border-radius: 5px;
+}
+
+input {
+  width: 200px;
+  padding: 8px;
+  margin: 6px;
+  border: 1px solid gray;
+}
+
+button {
+  padding: 8px 15px;
+  background-color: #3333cc;
+  color: white;
+  border: none;
+}
+
+button:hover {
+  background-color: #000099;
+}

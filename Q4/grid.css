@@ -1,0 +1,14 @@
+.main {
+    
+    display: grid; 
+    grid-template-columns: 1fr 1fr 1fr; /* 3 column */
+    gap: 10px;
+    padding: 20px;
+}
+
+.item {
+    background: rgb(160, 160, 201);
+    border: 2px solid black;
+    padding: 20px;
+    text-align: center;
+}
